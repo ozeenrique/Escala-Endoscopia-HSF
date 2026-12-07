@@ -1,4 +1,4 @@
-# HSF – Endoscopia | Dashboard de Sobreaviso — v9
+# HSF – Endoscopia | Dashboard de Sobreaviso — v10
 
 ## Alteração da v6
 
@@ -22,10 +22,10 @@ Quando o plantão ainda não iniciou, permanece apenas **Plantão não iniciado*
 - Contagem mensal pela data de origem.
 - Escala e alterações de outubro da v5 preservadas.
 
-Rodapé identificado como **v9**.
+Rodapé identificado como **v10**.
 
 
-## Alterações da escala — v9
+## Alterações da escala — v10
 
 - 24/10/2026 → Dra. Luciana
 - 25/10/2026 → Dra. Luciana
@@ -35,7 +35,7 @@ Rodapé identificado como **v9**.
 As demais regras e o layout da v6 foram preservados.
 
 
-## Alterações da escala — v9
+## Alterações da escala — v10
 
 - 28/12/2026 → Dr. Ricardo Mazagão
 - 30/12/2026 → Dr. Ricardo Mazagão
@@ -48,11 +48,14 @@ Contato cadastrado:
 As demais regras, horários e o layout da v7 foram preservados.
 
 
-## Alterações da escala — v9
+## Alterações da escala — v10
 
-- 30/11/2026 a 06/12/2026 → Dra. Luciana
-- 07/12/2026 a 13/12/2026 → Dr. Alexandre Célia
+Mantida a regra fixa:
+- segundas, quartas e sextas → Dr. José Henrique
 
-Os intervalos acima são inclusivos.
+Ajustes nos demais dias:
+- 01/12/2026, 03/12/2026, 05/12/2026 e 06/12/2026 → Dra. Luciana
+- 08/12/2026, 10/12/2026, 12/12/2026 e 13/12/2026 → Dr. Alexandre Célia
 
-As demais regras, horários, feriados, lógica de virada dos plantões e o layout da v8 foram preservados.
+Permanecem com Dr. José Henrique:
+- 30/11/2026, 02/12/2026, 04/12/2026, 07/12/2026, 09/12/2026 e 11/12/2026.
