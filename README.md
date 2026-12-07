@@ -1,4 +1,4 @@
-# HSF – Endoscopia | Dashboard de Sobreaviso — v8
+# HSF – Endoscopia | Dashboard de Sobreaviso — v9
 
 ## Alteração da v6
 
@@ -22,10 +22,10 @@ Quando o plantão ainda não iniciou, permanece apenas **Plantão não iniciado*
 - Contagem mensal pela data de origem.
 - Escala e alterações de outubro da v5 preservadas.
 
-Rodapé identificado como **v8**.
+Rodapé identificado como **v9**.
 
 
-## Alterações da escala — v8
+## Alterações da escala — v9
 
 - 24/10/2026 → Dra. Luciana
 - 25/10/2026 → Dra. Luciana
@@ -35,7 +35,7 @@ Rodapé identificado como **v8**.
 As demais regras e o layout da v6 foram preservados.
 
 
-## Alterações da escala — v8
+## Alterações da escala — v9
 
 - 28/12/2026 → Dr. Ricardo Mazagão
 - 30/12/2026 → Dr. Ricardo Mazagão
@@ -46,3 +46,13 @@ Contato cadastrado:
 - Dr. Ricardo Mazagão — (16) 99192-6117
 
 As demais regras, horários e o layout da v7 foram preservados.
+
+
+## Alterações da escala — v9
+
+- 30/11/2026 a 06/12/2026 → Dra. Luciana
+- 07/12/2026 a 13/12/2026 → Dr. Alexandre Célia
+
+Os intervalos acima são inclusivos.
+
+As demais regras, horários, feriados, lógica de virada dos plantões e o layout da v8 foram preservados.
